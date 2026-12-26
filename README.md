@@ -16,7 +16,7 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory dist
 
 Deschide [localhost:8080](http://127.0.0.1:8080/). Pe Windows poți înlocui `python3` cu `py -3`. Folosește HTTP pentru încărcarea texturilor. Aplicația este statică, cu Three.js r160 inclus local. Nu cere build, backend, chei API sau cont ChatGPT. **Fișierele din dist sunt chiar sursele editabile.**
 
-La prima deschidere ai garajul de seară, rotirea 360°, engleza și negrul lucios. Trage pentru a roti, apropie cu rotița sau două degete și folosește 0 pentru revenire. În Setup / Echipare găsești cinci finisaje, șase roți față, trei parbrize și accesoriile. Meniul de decor schimbă între studio, Route 66 și garaj.
+La prima deschidere ai motocicleta reală, negrul cu fulgi aurii, garajul de seară, rotirea 360° și engleza. Trage pentru a roti, apropie cu rotița sau două degete și folosește 0 pentru revenire. În Setup / Echipare alegi între motocicleta reală și proiect, apoi din șase finisaje, șase roți față, trei parbrize și accesorii. Motocicleta reală are două rezervoare: Standard, cel din filmări, și Long range, cel mărit. Meniul de decor schimbă între studio, Route 66 și garaj.
 
 ## Publicare pe alt server
 
@@ -24,7 +24,7 @@ Copiază conținutul directorului `dist/` cu aceeași structură. Păstrează de
 
 ## Verificări
 
-- `node tools/check.cjs` verifică sintaxa, Three.js, lista resurselor, comenzile pentru vopsea și valorile roților. Node 20+ este suficient. Avertismentul despre versiunea clasică Three.js provine din biblioteca inclusă.
+- `node tools/check.cjs` verifică sintaxa celor trei scripturi, Three.js, lista resurselor, comenzile pentru vopsea, butoanele celor două motociclete și ale celor două rezervoare, valorile roților. Node 20+ este suficient. Avertismentul despre versiunea clasică Three.js provine din biblioteca inclusă.
 - `sha256sum -c history/v34.sha256` compară fișierele cu versiunea originală importată. Diferențele sunt normale după modificări intenționate.
 - Pentru testul opțional de interfață, într-un mediu Python separat, rulează comenzile de mai jos. Poți seta variabila CHROMIUM la un executabil existent în locul instalării browserului.
 
@@ -34,7 +34,7 @@ python -m playwright install chromium
 python tools/smoke.py
 ```
 
-Testul deschide un server local temporar și încearcă două dimensiuni de fereastră. La import au trecut verificările Node și de integritate. Rularea Playwright a rămas neverificată din lipsa executabilului Chromium. Verifică separat pe telefoane reale.
+Testul deschide un server local temporar și încearcă două dimensiuni de fereastră. Trece prin finisaje, roți, parbrize, ambele motociclete, ambele rezervoare, decoruri și limbi. Ultima rulare, cu Chromium 159 și WebGL software, a trecut pe ambele dimensiuni. Verifică separat pe telefoane reale.
 
 ## Istoricul surselor
 
