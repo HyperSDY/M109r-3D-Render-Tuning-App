@@ -35,14 +35,26 @@ with sync_playwright() as pw:
             assert page.evaluate('wi')==i
         # Piesele ascunse și roata aleasă trec de la o motocicletă la alta
         page.locator('#wheels > *').nth(5).click()
+        # Rezervoarele: se vede numai cel ales, iar alegerea rămâne după trecerea pe la proiect
+        tank='i=>bike35.tanks.every((list,k)=>list.length&&list.every(o=>bike35.unlit.includes(o)||o.visible===(k===i)))'
+        for i in [1,0,1]:
+            page.locator('#tanks36 > *').nth(i).click()
+            assert page.evaluate(tank,i)
+            assert page.locator('#tanks36 [aria-pressed=true]').count()==1
+        assert page.locator('#guard').get_attribute('aria-pressed')=='false'
         for i in [1,0,1,0]:
             page.locator('#bikes35 > *').nth(i).click()
             page.wait_for_function('i=>bikes35[i]===bike35',arg=i)
             assert page.evaluate('bike35.real')==(i==0)
             assert page.evaluate('index10')==5
+            assert page.locator('#tankset36').is_visible()==(i==0)
+            assert page.evaluate('document.querySelector(\'[data-detail="16"]\').hidden')==(i==0)
+            assert page.locator('#guard').get_attribute('aria-pressed')==('true' if i else 'false')
+            assert page.evaluate('bike35.shields.every(o=>o.visible===!bike35.real)')
             assert abs(page.evaluate('bike35.axle.x-bike35.rear.x')-(1710 if i==0 else 1680))<.01
             assert page.evaluate('bikes35.every(b=>b.poses.every(([o])=>(o.parent===scene)===(b===bike35)))')
             assert page.evaluate('bike35.poses.filter(([o])=>o.userData.wheel!==undefined&&o.visible).every(([o])=>o.userData.wheel===5)')
+        assert page.evaluate(tank,1)
         page.click('#black30')
         assert page.evaluate('parts30.every(o=>o.material===paint)')
         page.click('#close')

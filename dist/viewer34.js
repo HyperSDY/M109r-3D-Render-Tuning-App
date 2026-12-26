@@ -1,4 +1,4 @@
-const dict24={"Motocicletă":"Motorcycle","Motocicleta reală":"Real bike","Proiect":"Project","Se construiește…":"Building the bike…","Finisaj":"Paint","Negru cu fulgi aurii":"Black, gold flake","Negru lucios":"Gloss black","SUZUKI &nbsp; / &nbsp; BAGGER SE": "SUZUKI &nbsp; / &nbsp; BAGGER SE", "Intruder M1800R": "Intruder M1800R", "Decor": "Scene", "Garaj seara": "Garage at dusk", "Studio alb": "White studio", "Route 66": "Route 66", "Trage pentru rotire · Folosește rotița pentru zoom": "Drag to rotate · Scroll to zoom", "Vederi": "Views", "Detalii": "Details", "Rotire 360°": "360° spin", "Echipare": "Setup", "Lumini": "Lights", "Față": "Front", "Spate": "Rear", "Stânga": "Left", "Dreapta": "Right", "De sus": "Top", "De la ghidon": "Rider view", "Nicio piesă găsită": "No matching parts", "Ghidon și bord": "Handlebars and dash", "Interior batwing": "Inner fairing", "Instrumente": "Instruments", "Quad Lock": "Quad Lock", "Ursuleț": "Teddy bear", "Boxă față": "Front speaker", "Partea din față": "Front end", "Batwing": "Batwing", "Far": "Headlight", "Roată față": "Front wheel", "Aripă față": "Front fender", "Radiator și chin scoop": "Radiator and chin scoop", "Motor și comenzi": "Engine and controls", "Motor stânga": "Engine left", "Motor dreapta": "Engine right", "Filtru stânga": "Left air filter", "Filtru dreapta": "Right air filter", "Platformă și schimbător": "Floorboard and shifter", "Platformă și frână": "Floorboard and brake", "Cric": "Kickstand", "Rezervor și șa": "Tank and seat", "Rezervor": "Fuel tank", "Profil rezervor": "Tank profile", "Șa": "Seat", "Spătar": "Backrest", "Spate și evacuare": "Rear and exhaust", "Coburi": "Saddlebags", "Plăcuță": "License plate", "Evacuare": "Exhaust", "Tobă sub cob": "Muffler under saddlebag", "Ieșire evacuare": "Exhaust outlet", "18″ Standard": "18″ Standard", "18″ Fat Tire": "18″ Fat Tire", "21″": "21″", "Parbriz": "Windshield", "Scurt": "Short", "Mediu": "Medium", "Înalt": "Tall", "Deflectoare": "Wind deflectors", "Lumină de zi": "Daylight", "Lumini LED": "LED lights", "Bord aprins": "Dashboard lights", "Rotire": "Rotate", "Trage cu degetul sau cu mouse-ul. Folosește săgețile de pe tastatură pentru reglaje fine.": "Drag with your finger or mouse. Use the arrow keys for fine adjustments.", "Zoom și deplasare": "Zoom and pan", "Apropie sau depărtează două degete ori folosește rotița. Mută imaginea cu două degete sau trage cu Shift apăsat.": "Pinch or scroll to zoom. Drag with two fingers or hold Shift while dragging to pan.", "Revenire": "Reset view", "Apasă de două ori pe motocicletă sau folosește săgeata circulară. Echiparea rămâne neschimbată.": "Double-tap the motorcycle or use the circular arrow. Your setup stays the same.", "Comenzi rapide": "Keyboard shortcuts", "Folosește + și − pentru zoom, 0 pentru revenire și Esc pentru a închide panoul.": "Use + and − to zoom, 0 to reset the view and Esc to close the panel.", "Mărește": "Zoom in", "Micșorează": "Zoom out", "Motocicletă 3D": "3D motorcycle", "Caută o piesă…": "Search parts…", "Caută o piesă": "Search parts", "Control cameră": "Camera controls", "Închide": "Close", "Revino la vederea inițială": "Reset view", "Cum folosesc modelul?": "How to use the viewer", "Comenzi principale": "Main controls", "Pauză": "Pause", "Trage pentru rotire · Două degete pentru zoom": "Drag to rotate · Pinch to zoom", "Limbă": "Language"}
+const dict24={"Motocicletă":"Motorcycle","Motocicleta reală":"Real bike","Proiect":"Project","Standard":"Standard","Long range":"Long range","Se construiește…":"Building the bike…","Finisaj":"Paint","Negru cu fulgi aurii":"Black, gold flake","Negru lucios":"Gloss black","SUZUKI &nbsp; / &nbsp; BAGGER SE": "SUZUKI &nbsp; / &nbsp; BAGGER SE", "Intruder M1800R": "Intruder M1800R", "Decor": "Scene", "Garaj seara": "Garage at dusk", "Studio alb": "White studio", "Route 66": "Route 66", "Trage pentru rotire · Folosește rotița pentru zoom": "Drag to rotate · Scroll to zoom", "Vederi": "Views", "Detalii": "Details", "Rotire 360°": "360° spin", "Echipare": "Setup", "Lumini": "Lights", "Față": "Front", "Spate": "Rear", "Stânga": "Left", "Dreapta": "Right", "De sus": "Top", "De la ghidon": "Rider view", "Nicio piesă găsită": "No matching parts", "Ghidon și bord": "Handlebars and dash", "Interior batwing": "Inner fairing", "Instrumente": "Instruments", "Quad Lock": "Quad Lock", "Ursuleț": "Teddy bear", "Boxă față": "Front speaker", "Partea din față": "Front end", "Batwing": "Batwing", "Far": "Headlight", "Roată față": "Front wheel", "Aripă față": "Front fender", "Radiator și chin scoop": "Radiator and chin scoop", "Motor și comenzi": "Engine and controls", "Motor stânga": "Engine left", "Motor dreapta": "Engine right", "Filtru stânga": "Left air filter", "Filtru dreapta": "Right air filter", "Platformă și schimbător": "Floorboard and shifter", "Platformă și frână": "Floorboard and brake", "Cric": "Kickstand", "Rezervor și șa": "Tank and seat", "Rezervor": "Fuel tank", "Profil rezervor": "Tank profile", "Șa": "Seat", "Spătar": "Backrest", "Spate și evacuare": "Rear and exhaust", "Coburi": "Saddlebags", "Plăcuță": "License plate", "Evacuare": "Exhaust", "Tobă sub cob": "Muffler under saddlebag", "Ieșire evacuare": "Exhaust outlet", "18″ Standard": "18″ Standard", "18″ Fat Tire": "18″ Fat Tire", "21″": "21″", "Parbriz": "Windshield", "Scurt": "Short", "Mediu": "Medium", "Înalt": "Tall", "Deflectoare": "Wind deflectors", "Lumină de zi": "Daylight", "Lumini LED": "LED lights", "Bord aprins": "Dashboard lights", "Rotire": "Rotate", "Trage cu degetul sau cu mouse-ul. Folosește săgețile de pe tastatură pentru reglaje fine.": "Drag with your finger or mouse. Use the arrow keys for fine adjustments.", "Zoom și deplasare": "Zoom and pan", "Apropie sau depărtează două degete ori folosește rotița. Mută imaginea cu două degete sau trage cu Shift apăsat.": "Pinch or scroll to zoom. Drag with two fingers or hold Shift while dragging to pan.", "Revenire": "Reset view", "Apasă de două ori pe motocicletă sau folosește săgeata circulară. Echiparea rămâne neschimbată.": "Double-tap the motorcycle or use the circular arrow. Your setup stays the same.", "Comenzi rapide": "Keyboard shortcuts", "Folosește + și − pentru zoom, 0 pentru revenire și Esc pentru a închide panoul.": "Use + and − to zoom, 0 to reset the view and Esc to close the panel.", "Mărește": "Zoom in", "Micșorează": "Zoom out", "Motocicletă 3D": "3D motorcycle", "Caută o piesă…": "Search parts…", "Caută o piesă": "Search parts", "Control cameră": "Camera controls", "Închide": "Close", "Revino la vederea inițială": "Reset view", "Cum folosesc modelul?": "How to use the viewer", "Comenzi principale": "Main controls", "Pauză": "Pause", "Trage pentru rotire · Două degete pentru zoom": "Drag to rotate · Pinch to zoom", "Limbă": "Language"}
 function tr24(v){return document.documentElement.lang==="en"?(dict24[v]||v):v}
 const small27=matchMedia('(max-width: 950px), (pointer:coarse)').matches
 let prevMove27=false,scale27=1,total27=0,samples27=0,viewH27=1
@@ -295,7 +295,8 @@ function bind33(o,on){
    const {position:p,uv}=o.geometry.attributes,{cols:n,rows:m}=o.userData
    const attr=new T.BufferAttribute(new Float32Array(p.count*2),2)
    for(let j=0;j<p.count;j++){
-    const [d,w]=pin33(key,Math.floor(j/(m+1))/n,j%(m+1)/m,p.getX(j),p.getY(j),p.getZ(j),n)
+    // Formele motocicletei reale își aduc singure distanța până la dungă
+    const [d,w]=o.userData.pin?.[j]||pin33(key,Math.floor(j/(m+1))/n,j%(m+1)/m,p.getX(j),p.getY(j),p.getZ(j),n)
     attr.setXY(j,w/48,Math.min(.999,Math.max(.001,1-(672+3*d)/1536)))
    }
    o.userData.origUV=uv;o.userData.bossUV=attr
@@ -426,6 +427,7 @@ async function finish30(on){
 // real=false este forma v34, păstrată neschimbată ca „Proiect”. Fiecare se construiește o singură dată, la prima afișare.
 function build35(real){
 const first35=scene.children.length
+if(real)Object.assign(kit36,{shell,oval,badge,face,fill,round,textOn,needle,grille,kn})
 // Cote Suzuki pentru motocicleta reală: ampatament 1.710 mm, unghi 31,25°, spate 240/40 R18 (Ø 649,2 mm), disc spate 275 mm.
 const ax=real?870:840,ay=real?328:326,rearR=real?324.6:333
 function identify10(start,id){for(let o of scene.children.slice(start))o.userData.wheel=id}
@@ -437,7 +439,8 @@ let front=x>0,w=front?cfg.mm/2:real?120:126,R=front?cfg.radius:rearR,y=front?ay:
 let seatR=front?cfg.bead:228.6,off=seatR-228.6,half=front?cfg.half:96
 let profile=front?[[1,0],[.994,.13],[.975,.26],[.94,.39],[.887,.52],[.815,.65],[.72,.79],[.61,.91],[.49,.98],[.39,1],[.30,.994],[.19,.96],[.09,(half+6)/w],[0,half/w],[-.016,(half-6)/w]]:null
 let tire=(a,t,s)=>{
- if(!front)return pt(a,R-55+55*pow(cos(t),.84),s*w*pow(sin(t),.88))
+ // Anvelopa reală de 240 are coroana mai rotundă decât cea din proiect
+ if(!front)return real?pt(a,R-60+60*pow(cos(t),1.15),s*w*sin(t)):pt(a,R-55+55*pow(cos(t),.84),s*w*pow(sin(t),.88))
  let [k,b]=curve(profile,t/2)
  return pt(a,seatR+cfg.flank*k,s*w*Math.min(1,b))
 }
@@ -494,7 +497,7 @@ surface(168,36,(u,v)=>{
 ring([x,y,z*.95],228+off,2,rim32);ring([x,y,z*.79],219+off,2.1,black)
 if(avon){for(let mm of [16.8,44.2]){let [k,p]=curve(profile,profileAt29(mm)/2);ring([x,y,s*w*p],seatR+cfg.flank*k,.48,rubber)}}
 else if(front){for(let t of [1.06,1.58]){let [k,p]=curve(profile,t/2);ring([x,y,s*w*p],seatR+cfg.flank*k,.65,rubber)}}
-else for(let q of [252,259,283])ring([x,y,s*w*(q===252?.938:q===259?.967:.976)],q+R-333,1.2,rubber)
+else for(let q of [252,259,283])ring([x,y,s*w*(q===252?real?.916:.938:q===259?real?.959:.967:.976)],q+R-333,1.2,rubber)
 
 let N=avon?32:front?34:27
 for(let i=0;i<N;i++){
@@ -552,7 +555,7 @@ for(const o of scene.children.slice(startFork))o.userData.fork=true
 }
 tube([[-840,333,s*148],[-501,251,s*153],[-408,211,s*151],[-349,177,s*150],[-251,168,s*148],[60,168,s*147],[244,168,s*145],[305,182,s*137],[347,259,s*126],...(real?[[412,560,s*104],[466,704,s*82],[506,790,s*44]]:[[557,815,s*99]])],23,black,90)
 tube([[-416,561,s*122],[-344,300,s*133],[-255,191,s*136],[-167,174,s*136],[170,174,s*142],[310,185,s*145],[357,265,s*132],...(real?[[404,520,s*106],[448,656,s*86],[494,748,s*46]]:[[561,784,s*100]])],22,black,72)
-tube([[442,666,s*158],[421,536,s*205],[403,452,s*222],[386,429,s*286],[375,423,s*364],[359,342,s*365],[329,247,s*339],[292,202,s*281],[245,164,s*168]],14,black)
+if(!real)tube([[442,666,s*158],[421,536,s*205],[403,452,s*222],[386,429,s*286],[375,423,s*364],[359,342,s*365],[329,247,s*339],[292,202,s*281],[245,164,s*168]],14,black)
 }
 
 buildFender27(wheels10[0]);function buildFender27(cfg){let start10=scene.children.length,ext=cfg.extra*.50
@@ -576,6 +579,7 @@ for(let i of [0,1]){
 identify10(start10,cfg.id)}
 // Radiator 
 function rad9(y){return 404+.33*(y-220)}
+if(real){shroud36();neck36();guard36()}else{
 box([rad9(433)-40,433,0],62,450,275,dark).rotation.z=-Math.atan(.33)
 for(let j=-31;j<=31;j++)rod([rad9(220)-6,220,j*4.4],[rad9(646)-6,646,j*4.4],1.1,pipe,1.1,6)
 for(let i=0;i<16;i++){
@@ -589,24 +593,30 @@ for(let s of S){
  rod([477,621,s*184],[477,621,s*201],11,rubber)
  rod([477,621,s*201],[477,621,s*202],6,black,6,6)
 }
+}
 // Bărbie cu panou adâncit și buză continuă
 function chin9(u,v){
  let q=2*v-1,t=Math.abs(q),[x,y,w,d]=curve([[424,214,177,1],[434,204,179,3],[435,198,180,10],[441,181,180,18],[454,170,179,19],[475,161,176,7],[489,156,172,0],[484,150,169,0],[452,145,163,0],[371,145,155,0],[278,145,141,0],[251,157,150,0],[295,211,172,0],[424,214,177,0]],u)
  let k=Math.min(1,Math.max(0,(t-.81)/.19)),r=Math.max(0,1-((t-.72)/.28)**2)
  return [x-(x-339)*.36*t**4-11*k*k-d/(1+Math.exp((t-.73+.43*u)*52)),y+4*r*sin(pi*u),q*w]
 }
-surface(90,84,chin9,trim31)
-for(let s of S){
+if(!real)surface(90,84,chin9,trim31)
+if(!real)for(let s of S){
  surface(90,24,(u,v)=>{let [x,y,z]=chin9(u,(s+1)/2);return [x+(345-x)*v,y+(178-y)*v,z+s*4*sin(pi*v)]},trim31)
  tube([[279,194,s*161],[312,216,s*174],[378,217,s*179],[432,217,s*147]],2,rubber)
 }
-tube([[-692,258,-150],[-640,206,-149],[-580,173,-148],[-532,168,-147],[-410,168,-147],[-244,168,-147],[-158,168,-147]],22,black,64)
-loft([[-671,212,-146,0,0],[-614,207,-146,36,23],[-553,195,-146,43,23],[-410,196,-146,44,23],[-286,187,-146,32,26],[-246,179,-146,0,0]],black,.52)
+if(!real){tube([[-692,258,-150],[-640,206,-149],[-580,173,-148],[-532,168,-147],[-410,168,-147],[-244,168,-147],[-158,168,-147]],22,black,64)
+loft([[-671,212,-146,0,0],[-614,207,-146,36,23],[-553,195,-146,43,23],[-410,196,-146,44,23],[-286,187,-146,32,26],[-246,179,-146,0,0]],black,.52)}
 
 
 function kn(p,s){
 let o=label(p,108,55,c=>{c.save();c.transform(1,0,-.32,1,77,0);c.fillStyle='#dedede';c.fillRect(0,29,138,88);c.fillRect(68,125,133,91);c.font='900 134px Arial';c.fillStyle='white';c.fillText('K',139,123);c.fillText('N',204,220);c.font='900 89px Arial';c.fillText('&',245,118);c.restore()});if(s<0)o.rotation.y=pi;return o}
-// Motor
+// Motor. Cel real are cilindrii, capacele, filtrele și evacuarea măsurate din filmări
+if(real){
+engine36();intake36();exhaust36();shift36()
+shell([[312,800,0,0,0],[318,800,0,62,70],[340,802,0,80,83],[392,792,0,78,84],[436,772,0,72,80],[464,752,0,58,70],[472,748,0,0,0]],black,0,.5)
+}
+else{
 ball([65,522,0],314,196,104,dark)
 ball([-344,397,0],130,160,119,black)
 for(let s of S){
@@ -614,8 +624,7 @@ tube([[-530,588,s*146],[-415,537,s*154],[-359,302,s*164]],17,black)
 for(let i=0;i<3;i++)tube([[425,748,s*(85+i*9)],[388,654,s*(100+i*9)],[361,553,s*(123+i*9)],[289,471,s*163]],7,pipe)
 rod([-428,478,s*150],[-428,478,s*173],12,steel,12,6)
 }
-if(real)shell([[312,800,0,0,0],[318,800,0,62,70],[340,802,0,80,83],[392,792,0,78,84],[436,772,0,72,80],[464,752,0,58,70],[472,748,0,0,0]],black,0,.5)
-else box([390,815,0],152,182,169,black)
+box([390,815,0],152,182,169,black)
 
 ball([0,317,0],363,182,178,black)
 for(let s of S){
@@ -685,6 +694,7 @@ badge17.rotation.copy(plaque17.rotation)
 for(let s of S)rod([-878+s*37,235-s*3.3,282],[-878+s*37,233-s*3.3,287],2.7,steel)
 tube(Array.from({length:53},(_,i)=>[-878+24*cos(pi*i/26),260+10*sin(pi*i/26),291]),2,inox17,54)
 tube([[-898,255,291],[-885,265,291],[-873,257,291],[-859,266,291]],2.6,inox17)
+}
 
 
 
@@ -712,6 +722,7 @@ for(let i=0;i<pos.count;i++){
 let t=79+s*pos.getX(i),r=60.3-.064*t
 pos.setXYZ(i,...point(t,r,pos.getY(i)/r))}
 mark.position.set(0,0,0);mark.rotation.set(0,0,0);mark.geometry=g;mark.material.side=T.DoubleSide}
+if(!real){
 filter7(1,164,554,233,-.115)
 for(let s of S){
 let shape8=new T.Shape([[-551,346],[-551,541],[-444,356]].map(([x,y])=>new T.Vector2(x,y)))
@@ -728,6 +739,7 @@ tube([[29,29,-437],[55,12,-459],[104,11,-473],[123,16,-477]],8,chrome)
 shell([[23,12,-443,0,0],[44,10,-460,6,20],[88,9,-468,7,24],[119,15,-475,6,14],[133,21,-479,0,0]],chrome,0,.68)
 rod([-27,123,-312],[-19,122,-297],5,chrome);rod([-95,193,-152],[-95,193,-211],7,chrome);rod([-95,193,-210],[-27,123,-312],4,steel)
 tube(Array.from({length:181},(_,j)=>{let t=j/180,a=pi*j/5;return [-85+53*t+6*cos(a),182-53*t+6*sin(a),-226-77*t-4*sin(a)+4*cos(a)]}),1.6,chrome,210)
+}
 
 // Rezervor, șa
 // Rezervor extins. Profil longitudinal, umeri, linia de sub rezervor
@@ -736,6 +748,7 @@ function fuel8(u,v){
 let [x,low,top,w]=curve(sections8,u)
 let [k,t]=curve([[0,1],[.22,.991],[.48,.957],[.666,.895],[.761,.839],[.862,.768],[.951,.666],[.995,.551],[.986,.34],[.903,.156],[.754,.044],[.622,.01],[.402,0],[0,.016]],v)
 return [x,low+t*(top-low)-83*t*T.MathUtils.smoothstep(x,183,240)*(1-T.MathUtils.smoothstep(abs(w*k),116,206))*(1-T.MathUtils.smoothstep(x,332,435)),w*k]}
+if(real){fuel36(0);fuel36(1)}else{
 for(let s of S){
 coat30(surface(108,80,(u,v)=>{let [x,y,z]=fuel8(u,v);return [x,y,z*s]},paint),'tsubaki',(u,v,x)=>[(x+283)/732,(v-.105)/.68],108,80)
 tube(Array.from({length:78},(_,i)=>{let [x,y,z]=fuel8(.055+.88*i/77,.813);return [x,y-1,z*s]}),3.7,black,80)}
@@ -747,21 +760,27 @@ rod(port8(x,y,a,-13),port8(x,y,a,d),r,d==9||d==6?black:d==12?pipe:chrome,r,64)}
 let flap8=box(port8(-13,956,.47,15),26,3,32,steel);flap8.rotation.z=.47
 box(port8(-13,956,.47,17),3,2,14,pipe).rotation.z=.47
 face([-74,923,0],21,25,-.965,c=>{fill(c,0,0,512,256,'#c7c7c7');fill(c,12,6,488,244,'#23252a');c.fillStyle='#eee';c.beginPath();for(let [i,[x,y]] of [[256,16],[439,75],[368,101],[232,59],[199,74],[431,148],[260,204],[70,149],[148,123],[275,167],[316,151],[74,74]].entries())c[i?'lineTo':'moveTo'](x,y);c.closePath();c.fill();textOn(c,'SUZUKI',256,240,35)})
+}
 
-loft([[-825,694,0,0,0],[-683,672,0,78,174],[-563,600,0,55,167],[-442,563,0,60,158],[-264,607,0,47,105],[-130,676,0,0,0]],trim31)
+if(real){seat36();covers36();plates36()}
+else loft([[-825,694,0,0,0],[-683,672,0,78,174],[-563,600,0,55,167],[-442,563,0,60,158],[-264,607,0,47,105],[-130,676,0,0,0]],trim31)
 let seat7=[[-744,781,0,0],[-710,802,28,112],[-671,782,55,167],[-628,748,76,191],[-583,693,88,198],[-534,651,78,194],[-480,634,62,185],[-401,639,47,166],[-327,662,40,136],[-272,684,35,102],[-244,691,15,68],[-232,693,0,0]]
 function saddle7(t,a,pad=0){
 let [x,y,h,w]=curve(seat7,t),k=pow(sin(a),.79),c=pow(cos(a),.63)
 return [x,y+h*c+Math.max(0,c)*(22*k*k-8)*Math.min(1,h/40)+pad,w*k]}
+if(!real){
 surface(88,80,(t,v)=>saddle7(t,v*2*pi),seat)
 for(let s of S){
 tube(Array.from({length:56},(_,i)=>saddle7(.025+.93*i/55,s*1.04,1)),2.35,black,62)
 tube(Array.from({length:56},(_,i)=>saddle7(.035+.91*i/55,s*.99,1.4)),.85,pipe,62)}
 tube(Array.from({length:48},(_,j)=>saddle7(.345+.065*cos((j/47-.5)*pi),1.01*(2*j/47-1),1.5)),2,pipe,52)
+}
 function shell(rows,m,ax=0,p=.46){return loft(rows,m,p,ax)}
 function oval(p,rx,ry,r,m,axis=0){let a=[];for(let i=0;i<=64;i++){let b=i*pi/32,x=rx*cos(b),y=ry*sin(b);a.push([p[0]+(axis===0?0:x),p[1]+(axis===1?0:y),p[2]+(axis===0?x:axis===1?y:0)])}return tube(a,r,m,80)}
 let backStart=scene.children.length
 
+if(real)back36()
+else{
 loft([[-714,794,0,11,45],[-714,822,0,17,45],[-715,837,0,9,38],[-732,859,0,6,29],[-741,899,0,6,24]],steel,.24,1)
 box([-716,825,0],47,19,88,black)
 function pad9(u,v){
@@ -775,14 +794,15 @@ loft([[-731,864,0,2,46],[-731,869,0,5,58],[-733,902,0,5,48],[-736,947,0,5,61],[-
 for(let [z,y] of [[0,968],[46,877],[-46,877],[-19,901],[19,901]])rod([-730,y,z],[-746,y,z],4.6,chrome,4.6,8)
 rod([-744,897,-32],[-744,897,32],8,chrome)
 for(let s of S)rod([-744,897,32*s],[-744,897,36*s],5,steel,5,6)
+}
 
 function badge(p,size){let points=[[0,1],[.85,.34],[.51,.1],[-.12,.57],[-.3,.46],[.82,-.3],[0,-1],[-.85,-.35],[-.52,-.1],[.11,-.56],[.28,-.43],[-.83,.3]],sh=new T.Shape(points.map(([x,y])=>new T.Vector2(size*x,size*y)));mesh(new T.ExtrudeGeometry(sh,{depth:2,bevelEnabled:false}),black,p).rotation.y=-pi/2}
-badge([-742,936,0],19)
+if(!real)badge([-742,936,0],19)
 let backParts=scene.children.slice(backStart)
 // Aripă centrală
 let rearRows=[[-1902,176,194,2],[-1835,175,216,62],[-1768,175,252,116],[-1701,177,302,122],[-1570,180,409,126],[-1370,190,566,130],[-1160,450,708,136],[-995,635,783,146],[-824,688,825,154],[-698,693,799,149],[-605,645,714,110]]
 function fender(u,v){let [x,y,t,w]=curve(rearRows,u),[k,h]=curve([[0,1],[.13,.994],[.37,.954],[.74,.90],[.93,.865],[.99,.80],[1,.65],[1,.16],[.95,.025],[.84,0],[0,0]],v);return [x,y+h*(t-y),k*w]}
-for(let s of S){
+if(real)tail36();else for(let s of S){
 coat30(surface(96,66,(u,v)=>{let [x,y,z]=fender(u,v);return [x,y,s*z]},paint),'ryu',(u,v,x,y,z)=>[.5+s*Math.min(.5,.36*abs(z)/Math.max(1,curve(rearRows,u)[3])+.14*v/.43),(-x-723)/1175],96,66)
 tube(Array.from({length:28},(_,i)=>{let [x,y,z]=fender(.684+.045*(i/27)**2,.58*i/27);return [x,y,s*z]}),2.3,dark)
 }
@@ -875,7 +895,7 @@ if(!axis)face(tr(0,-h*.71,38),33,8,0,c=>{fill(c,0,0,512,256,'#111114');textOn(c,
 covers.push(...scene.children.slice(start))
 }
 
-for(let s of S){
+if(real)bags36(covers);else for(let s of S){
 coat30(surface(160,120,(u,v)=>bag(u,v,s),paint),'koi',bagUV30,160,120).userData.sumi=s>0
 let end=v=>.344+.061*v
 let seam12=(u,v)=>v*(.405+.033*T.MathUtils.smoothstep(u,.59,.79))
@@ -901,14 +921,14 @@ box([-608,666,s*z],17,72,32,steel).rotation.z=.15
 for(let i=-1;i<=1;i++){rod([-597-4*i,668+i*23,s*z-16],[-597-4*i,668+i*23,s*z+16],6,chrome)
 for(let j of S)ball([-592-4*i,677+i*23,s*z+9*j],3,3,3,black)}
 }}
-let plate=label([-1640,364,0],198,125,c=>{
+let plate=label(real?[-1613.5,370,0]:[-1640,364,0],real?240:198,real?130:125,c=>{
 c.fillStyle='#141416';c.fillRect(0,0,512,256);c.fillStyle='#f6f5f0';c.fillRect(6,6,500,244);c.fillStyle='#114392';c.fillRect(7,7,84,242);c.fillStyle='white';c.font='bold 51px Arial';c.fillText('RO',11,222)
 for(let i=0;i<12;i++){c.fillStyle='#ffcd4a';c.fillRect(46+30*cos(i*pi/6),84+30*sin(i*pi/6),5,5)}
 c.fillStyle='#151515';c.textAlign='center';c.font='bold 110px Arial';c.fillText('M1800r',298,121,371);c.font='bold 88px Arial';c.fillText('Bagger SE',298,221,382)
 })
-plate.rotation.order='YXZ';plate.rotation.y=-pi/2;plate.rotation.x=-.89
-let surround=box([-1634,356,0],204,132,11,black);surround.rotation.copy(plate.rotation)
-box([-1592,414,0],29,14,39,black).rotation.z=.67
+plate.rotation.order='YXZ';plate.rotation.y=-pi/2;plate.rotation.x=real?-1.03:-.89
+let surround=real?box([-1611.7,367,0],245,135,5,black):box([-1634,356,0],204,132,11,black);surround.rotation.copy(plate.rotation)
+box(real?[-1557,402,0]:[-1592,414,0],29,14,39,black).rotation.z=real?.54:.67
 // Carenă sculptată pe secțiuni transversale
 // Secțiuni laterale ale carenei. Coordonate x,y de la muchia V la returul interior.
 function spline6(rows,t){
@@ -937,6 +957,7 @@ return [x+.115*(790-x),y,z]}
 const outer=surface(160,104,point,mat6)
 if(rows[0].length===23)coat30(outer,'kabuto',(u,v,x,y,z)=>[.5-z/958,1-(v*.70+.30*(y-924)/1210)/.289],160,104)
 return point}
+if(real)fairing36();else{
 let wing6=body6([
 // z   ridge      plane      plane      crown    top        rear deck   back       lower back  bottom    fold      bevel
 [0, 791, 897, 782, 933, 687, 1102, 580, 1243, 514, 1262, 372, 1255, 276, 1242, 276, 1026, 456, 958, 691, 893, 775, 885],
@@ -1006,7 +1027,9 @@ coat30(shell([[354,856,s*205,0,0],[355,889,s*220,27,65],[359,944,s*244,36,79],[3
 
 
 }
+}
 let shortScreen=[],tallScreen=[],lowScreen=[]
+if(real)[shortScreen,tallScreen,lowScreen]=screens36();else{
 function wind(u,v,tall=false){let a=2*v-1,w=tall?curve([[297],[299],[280],[235],[219],[205],[191],[178],[169]],u)[0]:291-56*u;return [539-(tall?141:85)*u-151*a*a*w/296,1249+u*(tall?316-16*a*a:195-33*a*a-60*a**10),a*w]}
 let rim=mat(0x5d5145,.3,.2);rim.transparent=true;rim.opacity=.48
 for(let tall of [true,false]){
@@ -1015,13 +1038,14 @@ group.push(surface(54,88,(u,v)=>wind(u,v,tall),glass))
 for(let j of [0,1])group.push(tube(Array.from({length:40},(_,i)=>wind(i/39,j,tall)),1.6,rim))
 group.push(tube(Array.from({length:55},(_,i)=>wind(1,i/54,tall)),1.5,rim,54))}
 lowScreen.push(surface(48,64,(u,v)=>{let a=2*v-1;return [540-89*u-104*a*a,1249+u*(118-23*a*a-25*a**6),a*(254-77*u)]},mat(0x171d24,.42,.3)))
-for(let o of [...tallScreen,...lowScreen])o.visible=false
 tube(Array.from({length:41},(_,i)=>wind(0,.086+.828*i/40)),18,black)
 for(let i of [.13,.5,.87]){let [x,y,z]=wind(0,i);rod([x+8,y,z],[x+23,y,z],8,chrome);rod([x+23,y,z],[x+24,y,z],3,pipe,3,6)}
 for(let s of S)for(let i=0;i<3;i++){let p=[];for(let [f,h] of [[0,-5],[.09,4],[.23,7],[.81,6],[1,-5],[.81,-6],[0,-5]]){let [x,y,z]=wind(0,.5+s*(.033+i*.115+.093*f));p.push([x+18,y+h,z])}tube(p,1.3,steel)}
+}
+for(let o of [...tallScreen,...lowScreen])o.visible=false
 let dashStart=scene.children.length
 // Consolă
-box([255,1127,0],86,190,300,panel32)
+if(!real)box([255,1127,0],86,190,300,panel32)
 let displayUnit=box([176,1169,0],35,97,163,rubber);displayUnit.rotation.z=-.14
 box([157,1172,0],6,88,150,mat(0x15191e,.32,.14)).rotation.z=-.14
 box([187,1087,0],51,33,178,dark)
@@ -1041,15 +1065,16 @@ round(c,217,83,78,43,5,on?'#f2330c':'#87978a');textOn(c,'GEAR',174,117,14);textO
 for(let [i,t] of ['←','◉','N','FI','⛽','T','→'].entries()){let x=159+i*33;round(c,x-14,171,29,30,14,on&&i===2?'#00ff70':on&&i===4?'#ff2013':'#333844');textOn(c,t,x,192,15,i===2?'white':'#9199a3')}
 for(let [x,y] of [[30,46],[482,46],[97,160],[415,160]]){round(c,x-11,y-11,22,22,11,'#c7c7c9');round(c,x-5,y-5,10,10,5,'#525357')}
 })
-let speed=face([87,1018,0],145,83,-1.207,c=>{
-round(c,0,0,512,256,58,'#10151d')
+let speeds=(real?[0,1]:[null]).map(k=>{let first=scene.children.length,speed=face(real?[111,1040.6,0]:[87,1018,0],real?150:145,real?96:83,real?-1.311:-1.207,c=>{
+if(real){c.beginPath();for(let [i,[x,z]] of glass36.entries())c[i?'lineTo':'moveTo'](256+z*3.413,256-(x-63)*2.7);c.closePath();c.fillStyle='#10151d';c.fill();c.clip()}else round(c,0,0,512,256,58,'#10151d')
 for(let i=0;i<=48;i++){let a=-1.24+i*2.48/48,l=i%4?8:17
 needle(c,256+208*sin(a),219-161*cos(a),256+(208-l)*sin(a),219-(161-l)*cos(a),i%4?2:4,on?'#ff4a38':'#e1e9f4')
 if(i%4===0)textOn(c,i*5,256+232*sin(a),225-186*cos(a),17,on?'#ff6751':'#e1e9f4')}
 textOn(c,'km/h',256,143,17);needle(c,255,188,65,167,6,'#ef462d');round(c,243,176,26,26,13,'#232936')
 for(let j of S){round(c,200+j*165,194,111,40,4,on?'#ff411e':'#9baca4');let x=256+j*36;round(c,x-15,210,30,27,6,'#3e424b');round(c,x-10,215,20,16,5,'#11161e');textOn(c,j<0?'SEL':'ADJ',x,204,11)}
 })
-if(!on){let bezel=box([91,1007,0],151,88,18,black);bezel.rotation.copy(speed.rotation)}
+if(!on&&!real){let bezel=box([91,1007,0],151,88,18,black);bezel.rotation.copy(speed.rotation)}
+if(real){place36(first,k);speed.userData.tank=k}return speed})
 let faceplate=face([151,1173,0],148,84,-.14,c=>{
 let g=c.createLinearGradient(0,0,112,250);g.addColorStop(0,'#2b3341');g.addColorStop(.55,'#1c2026');g.addColorStop(1,'#0e1114');fill(c,0,0,512,256,g)
 if(on){
@@ -1064,7 +1089,7 @@ textOn(c,'TITLE',276,98,63,'#ff4535','monospace');textOn(c,'USB    01    00:00',
 for(let i=0;i<10;i++)round(c,118+i*33,183,29,25,4,'#f52619')
 for(let [r,col] of [[48,'#ec1c0b'],[43,'#242227'],[35,'#424249'],[31,'#131116']]){c.beginPath();c.ellipse(62,121,r,1.4*r,0,0,pi*2);c.fillStyle=col;c.fill()}
 fill(c,461,54,23,110,'#ff3822');fill(c,63,224,370,6,'#ff3c18')})
-for(let o of [radio,faceplate,dial,speed]){o.visible=on;(on?lit:unlit).push(o)}}
+for(let o of [radio,faceplate,dial,...speeds]){o.visible=on;(on?lit:unlit).push(o)}}
 for(let s of S){
 let z=s*106
 box([202,1160,z],22,116,80,black)
@@ -1079,7 +1104,7 @@ face([170,1141,z],36,36,0,c=>{if(s<0){textOn(c,'12V',256,160,79,'#898d90')}else{
 rod([189,1091,-68],[189,1091,68],28,paint)
 for(let z of [-75,75])rod([189,1091,z-8],[189,1091,z+8],30,rubber)
 rod([161,1066,-62],[161,1066,62],2,steel)
-for(let o of scene.children.slice(dashStart))if(o.position.y>1060.5){o.position.x+=132;o.position.y+=19}
+if(real)dash36(dashStart);else for(let o of scene.children.slice(dashStart))if(o.position.y>1060.5){o.position.x+=132;o.position.y+=19}
 
 
 // Jug superior și suportul dublu de ghidon
@@ -1110,12 +1135,13 @@ for(let s of S){
  stud16(340,954,w,17,5,rubber)
  stud16(339,959,w,15,7,black,8)
  tube([[288,958,w],[281,978,w],[269,999,w],[249,1022,w],[234,1041,w],[219,1060,w]],13,paint,48)}
+ if(real)continue
  rod([219,1060,74*s],[219,1060,81*s],20.5,black)
  rod([219,1060,w-14],[219,1060,w+14],25,black)
  for(let x of [201,237])rod([x,1073,w],[x,1083,w],5,steel,5,6)
  rod([219,1060,s*63],[219,1060,s*126],19.5,paint)
 }
-rod([219,1060,-65],[219,1060,65],13,chrome)
+if(real)bars36();else rod([219,1060,-65],[219,1060,65],13,chrome)
 let pod15=new T.Shape()
 pod15.moveTo(-73,21);pod15.quadraticCurveTo(-75,29,-64,30)
 pod15.quadraticCurveTo(0,39,64,30);pod15.quadraticCurveTo(75,29,73,21)
@@ -1123,20 +1149,20 @@ pod15.lineTo(71,-6);pod15.quadraticCurveTo(70,-12,58,-14)
 pod15.lineTo(32,-22);pod15.lineTo(27,-32);pod15.lineTo(-27,-32);pod15.lineTo(-32,-22)
 pod15.lineTo(-58,-14);pod15.quadraticCurveTo(-70,-12,-71,-6);pod15.closePath()
 for(let [x,y,d,m] of [[195,1047,20,black],[174,1057,2,pipe]]){
- let p=cut(pod15,d,1.5,m,[x,y,0]);p.rotation.set(-.42,-pi/2,0,'YXZ')}
+ let p=cut(pod15,d,1.5,m,real?[x+34,y+66,0]:[x,y,0]);p.rotation.set(-.42,-pi/2,0,'YXZ')}
 
 for(let s of S){
 
-let P=(x,y,z)=>[x,y+22*T.MathUtils.smoothstep(y,1120,1300),s*z]
+let P=real?(x,y,z)=>{let [a,b,c]=lift36(x,y,z);return [a,b,s*c]}:(x,y,z)=>[x,y+22*T.MathUtils.smoothstep(y,1120,1300),s*z]
 // Montanți arcuiți, îmbinări la unghi, capetele coborâte ușor
 let stem13=[P(219,1056,107),P(202,1116,108),P(172,1195,116),P(133,1264,135),P(90,1326,161)]
-tube(stem13,19.5,paint,56)
 let grip13=t=>P(90-.266*(t-161),1326-.15*(t-161),t)
+if(!real){tube(stem13,19.5,paint,56)
 rod(grip13(146),grip13(320),19.5,paint)
 rod(grip13(320),grip13(469),20.4,rubber)
 for(let t of [326,336,459,464])rod(grip13(t),grip13(t+3),21.5,black)
 rod(grip13(469),grip13(475),19,black,16)
-rod(grip13(475),grip13(476),12,pipe)
+rod(grip13(475),grip13(476),12,pipe)}
 rod(grip13(266),grip13(280),27,steel)
 rod(grip13(279),grip13(327),35,steel,32)
 rod(grip13(327),grip13(332),25,black)
@@ -1144,17 +1170,20 @@ box(P(39,1310,304),36,44,43,steel).rotation.x=.15*s
 box(P(18,1321,305),9,25,20,mat(0xc41323)).rotation.z=-.42
 box(P(18,1292,304),12,12,24,black)
 rod(P(44,1319,303),P(44,1291,303),22,pipe)
-if(s<0)face([12,1342,-305],13,14,-.38,c=>textOn(c,'△',256,190,192))
+if(s<0)face(real?P(12,1320,305):[12,1342,-305],13,14,-.38,c=>textOn(c,'△',256,190,192))
 let res13=box(P(95,1332,288),55,29,76,steel);res13.rotation.y=-.19*s
 box(P(95,1348,288),56,5,77,chrome).rotation.y=-.19*s
 for(let k of [-1,1])rod(P(94,1350,288+k*28),P(94,1353,288+k*28),4,pipe)
 tube([P(102,1311,295),P(118,1306,345),P(91,1291,407),P(65,1280,460)],5.8,black)
 ball(P(65,1280,460),7,7,7,black)
-tube([P(75,1331,302),P(79,1378,323),P(92,1442,422)],8.3,chrome)
-rod(P(79,1374,321),P(92,1442,422),12,chrome,7)
+const back36=real?-42:0
+tube([P(75,1331,302),P(79+.2*back36,1378,323),P(92+back36,1442,422)],8.3,chrome)
+rod(P(79+.2*back36,1374,321),P(92+back36,1442,422),12,chrome,7)
+const mirrorStart36=scene.children.length
 shell([[96,1445,425*s,0,0],[95,1456,429*s,18,53],[98,1487,440*s,24,68],[96,1523,446*s,18,60],[94,1532,448*s,0,0]],chrome,1,.45)
 shell([[73,1453,429*s,0,0],[73,1461,431*s,4,43],[72,1494,441*s,4,61],[74,1520,445*s,4,54],[75,1527,446*s,0,0]],steel,1,.46)
-for(let k=-2;k<=2;k++){let path=[P(106,1416,420),P(119,1449,432+11*k),P(122,1471,443+21*k),P(114,1499,448+22*k)]
+if(real){let [x,y]=lift36(96,1466,440);for(let o of scene.children.slice(mirrorStart36))o.position.add(V(x-96+back36,y-1488,6*s))}
+for(let k=-2;k<=2;k++){let path=[P(106+back36,1416,420),P(119+back36,1449,432+11*k),P(122+back36,1471,443+21*k),P(114+back36,1499,448+22*k)]
 tube(path,4.4,chrome,18);for(let i of [1,2,3])ball(path[i],5,5,5,chrome)}
 tube([P(61,1312,301),P(89,1294,189),P(157,1217,139),P(216,1090,131),P(283,985,100),P(310,970,90),P(399,969,84)],4.5,rubber)
 
@@ -1184,6 +1213,7 @@ rod(P(632,750,171),P(635,681,192),9,black)}
 
 // Quad Lock, la stânga turometrului
 let q13=mat(0x28282a,.17,.52),qEdge=mat(0x121314,.3,.45)
+const quadStart36=scene.children.length
 rod([227,1033,-109],[218,1064,-109],25,qEdge)
 rod([218,1056,-110],[151,1095,-110],10,black)
 rod([151,1095,-110],[151,1095,-85],12,pipe)
@@ -1203,6 +1233,7 @@ box([6,-4,32],12,18,13,q13)
 let tilt13=new T.Quaternion().setFromAxisAngle(V(0,0,1),-.27)
 for(let o of scene.children.slice(qStart)){o.position.applyQuaternion(tilt13).add(V(130,1102,-112));o.quaternion.premultiply(tilt13)}
 tube([[141,1072,-112],[161,1037,-123],[182,1031,-139],[212,1044,-135],[278,1005,-113],[321,982,-102],[393,976,-84]],2.5,rubber)
+if(real)for(let o of scene.children.slice(quadStart36))o.position.add(V(32,64,-2))
 
 let bearStart13=scene.children.length;let wood=mat(0x5b3821,.14,.36)
 
@@ -1222,7 +1253,7 @@ ball([8,1210,289+s*13],3.7,3.7,3.7,black);ball([5,1211,289+s*13],1,1,1,chrome)
 rod([32,1175,289+s*7],[31,1174,289+s*19],4,wood)
 ball([31,1174,289+s*19],4,4,4,wood)
 ball([31,1157,289+s*7],5,8,5,wood);ball([28,1154,289+s*7],4,4,4,tan7)}
-for(let o of scene.children.slice(bearStart13))o.position.y+=22
+for(let o of scene.children.slice(bearStart13))if(real)o.position.add(V(81,123,-8));else o.position.y+=22
 let handStart13=scene.children.length
 let guard8=new T.Shape([[287,1334],[329,1346],[424,1340],[470,1319],[478,1283],[454,1252],[380,1250],[304,1273]].map(([z,y])=>new T.Vector2(-z,y)))
 for(let j of [-1,0,1])opening(guard8,43,3.3,-406,1296+j*13,.068,36)
@@ -1239,7 +1270,8 @@ rod([95,1317,301],[134,1305,304],7,black)
 
 
 
-for(let o of scene.children.slice(handStart13))o.position.y+=22
+for(let o of scene.children.slice(handStart13))if(real)o.position.add(V(4,82,0));else o.position.y+=22
+const switchStart36=scene.children.length
 box([45,1335,-259],32,48,26,black)
 for(let y of [1324,1345]){
  box([27,y,-259],7,18,24,pipe)
@@ -1249,6 +1281,7 @@ box([44,1283,-301],35,23,70,black)
 for(let i=0;i<3;i++){box([25,1283,-322+i*21],8,17,17,pipe);ball([20,1283,-322+i*21],2,3,3,steel)}
 rod([73,1328,235],[73,1373,235],9,black)
 rod([90,1377,235],[51,1377,235],14,black);ball([50,1377,235],4,10,10,pipe)
+if(real)for(let o of scene.children.slice(switchStart36)){let {x,y,z}=o.position;o.position.set(...lift36(x,y-22,z))}
 
 
 
@@ -1257,12 +1290,13 @@ rod([90,1377,235],[51,1377,235],14,black);ball([50,1377,235],4,10,10,pipe)
 
 
 
+const lampStart36=scene.children.length
 let outlineLamp=[[0,895],[49,892],[80,881],[89,862],[81,833],[62,801],[41,781],[20,775],[0,774]]
 function beam(t,k,x){let [z,y]=curve(outlineLamp,t<=.5?t*2:2-2*t);return [x,836+(y-836)*k,(t>.5?-1:1)*z*k]}
-for(let [m,k,x,d] of [[paint,1.23,693,34],[black,1.12,723,8],[steel,1.035,730,4],[dark,1,734,5]]){
+for(let [m,k,x,d] of [[paint,real?1.07:1.23,693,34],[black,real?1.03:1.12,723,8],[steel,1.035,730,4],[dark,1,734,5]]){
 surface(100,16,(u,v)=>{let [q,f]=curve([[0,-1],[.89,-1],[.98,-.8],[1,-.3],[.978,0],[.9,.05],[0,0]],v);return beam(u,k*q,x+d*f)},m)}
 function band4(k,x,d,m){tube(Array.from({length:97},(_,i)=>beam(i/96,k,x)),d,m,112)}
-band4(1.09,728,3.2,black);band4(.985,736,2,chrome);band4(.864,740,6,steel)
+band4(real?1.02:1.09,728,3.2,black);band4(.985,736,2,chrome);band4(.864,740,6,steel)
 let lens=mat(0x30363c,.44,.12,.65)
 for(let [z,y,r] of [[0,815,26],[46,856,17],[-46,856,17]]){
 rod([735,y,z],[743,y,z],r+2,black)
@@ -1277,17 +1311,21 @@ box([754,862,j*19],2,32,3.4,led)}
 band4(.858,743,4,pipe)
 tube(Array.from({length:85},(_,i)=>beam(.165+.67*i/84,.858,744)),4.65,led,100)
 for(let j=0;j<154;j++){rod(beam(j/154,.818,748),beam(j/154,.894,748),.38,steel,.38,6)}
-surface(112,22,(u,v)=>beam(u,v*1.038,734+28*(1-v*v)),glass)
+surface(112,22,(u,v)=>beam(u,v*(real?1:1.038),734+28*(1-v*v)),glass)
+if(real)lamp36(lampStart36)
 
 if(!real)for(let s of S){
 shell([[681,739,108*s,0,0],[681,746,107*s,22,44],[675,771,119*s,27,42],[669,790,133*s,16,24],[666,796,133*s,0,0]],chrome,1)
 rod([685,751,123*s],[704,751,123*s],6,pipe,6,6)}
 
-let shields=[]
+let shields=real?winter36():[]
 for(let s of S){
+if(!real){
 let shape=new T.Shape([[165,172],[294,184],[334,259],[350,411],[338,517],[195,585],[164,522]].map(([x,y])=>new T.Vector2(-s*x,y)))
 let panel=mesh(new T.ExtrudeGeometry(shape,{depth:6,bevelSegments:3,bevelSize:4,bevelThickness:3}),rubber,[255,0,0]);panel.rotation.order='ZYX';panel.rotation.y=pi/2;panel.rotation.z=-.31;shields.push(panel)
 for(let [z,y] of [[212,245],[298,256],[230,402],[312,398],[214,511]])shields.push(ball([267+.32*y,y,z*s],5,5,5,steel))
+}
+const pegStart36=scene.children.length
 
 
 // Platforme pilot: u spre călcâi, v spre exterior
@@ -1331,7 +1369,12 @@ for(let x of [211,231])box(p18(x,243,294),5,17,22,steel)
 tube(Array.from({length:97},(_,i)=>p18(214+i*14/96,242+9*sin(i*pi/12),287+9*cos(i*pi/12))),1.65,steel,112)
 rod(p18(228,248,206),p18(228,248,243),14,pipe)
 rod(p18(228,248,242),p18(228,248,248),8,chrome,8,6)
-if(s>0){
+if(real){
+ // Pe motocicleta reală scărița stă mai sus și mai în spate, înclinată spre călcâi
+ const m=new T.Matrix4().makeTranslation(205,350,0).multiply(new T.Matrix4().makeRotationZ(17.4*pi/180)).multiply(new T.Matrix4().makeTranslation(-262,-262,0))
+ for(const o of scene.children.slice(pegStart36))o.applyMatrix4(m)
+ if(s>0)brake36();else stand36()
+}else if(s>0){
  tube([[228,248,238],[251,279,246],[289,307,292],[302,320,305],[314,339,306]],7,chrome)
  rod([316,342,298],[316,342,371],11,metal18,11,48)
  for(let sign of S)for(let k=0;k<16;k++)tube(Array.from({length:35},(_,i)=>{
@@ -1349,21 +1392,24 @@ if(s>0){
 
 
 
+if(!real){
 rod([-373,350,162*s],[-405,380,312*s],13,steel)
 box([-410,386,303*s],83,14,49,chrome)
 box([-410,395,303*s],75,6,40,rubber)
 }
+}
 
 
 shell(real?[[520,690,0,0,0],[522,716,0,46,84],[528,754,0,58,88],[518,812,0,64,88],[504,858,0,0,0]]:[[556,686,0,0,0],[558,716,0,72,148],[570,754,0,103,156],[561,810,0,115,157],[544,851,0,0,0]],black,1)
-ball([144,640,0],262,105,129,black)
-for(let s of S){
+if(!real)ball([144,640,0],262,105,129,black)
+if(!real)for(let s of S){
 tube([[102,717,139*s],[215,680,148*s],[324,682,137*s],[411,702,97*s]],17,black)
 tube([[101,677,131*s],[107,579,146*s],[135,487,140*s],[154,367,145*s]],12,black)
 tube([[-546,687,141*s],[-512,605,149*s],[-455,486,149*s],[-411,217,139*s]],18,black)
 
 }
 // Carterul stâng
+if(!real){
 shell([[-420,307,-132,0,0],[-381,301,-156,92,46],[-254,304,-158,96,55],[-155,306,-162,94,58],[-60,313,-168,95,58],[71,320,-155,113,62],[160,322,-148,119,65],[231,323,-137,81,48],[244,326,-125,0,0]],chrome,0,.49)
 shell([[-389,339,-177,0,0],[-343,342,-184,61,42],[-241,339,-187,68,47],[-172,340,-195,72,49],[-112,338,-202,67,48],[-79,339,-203,34,32],[-78,341,-199,0,0]],chrome,0,.73)
 tube([[-216,405,-196],[-216,395,-227],[-211,371,-235],[-209,335,-237],[-213,302,-233],[-204,278,-224],[-191,251,-214],[-182,221,-207],[-181,210,-190]],3.5,black)
@@ -1376,6 +1422,7 @@ for(let j=0;j<10;j++){let a=j*pi/5;for(let [r,z] of [[106,-225],[61,-277]]){let 
 
 let service=label([-295,342,-236],100,49,c=>{c.fillStyle='#babcb9';c.fillRect(0,0,512,256);c.fillStyle='#151519';c.font='bold 54px Arial';c.fillText('SKR SUPERBIKES',12,72,490);c.fillRect(16,87,480,8);c.fillStyle='#f0cb2d';c.fillRect(110,146,265,54);c.fillStyle='black';c.font='bold 38px Arial';c.fillText('HYPERPRO',125,188)})
 service.rotation.y=pi
+}
 
 for(let s of S){
 {let stamp=label([634,535,s*149],86,21,c=>{c.fillStyle='#3a2369';c.fillRect(0,0,512,256);c.fillStyle='#fadb43';c.font='italic 900 152px Arial';c.fillText('HYPERPRO',6,186,501)})
@@ -1411,7 +1458,7 @@ function wrap35(mark,s){
  g.computeVertexNormals();mark.geometry=g;mark.position.set(0,0,0);mark.userData.fork=true
 }
 if(real){
- const satin=mat(0x17171a,.42,.44),low=510,high=705,start=scene.children.length
+ const satin=mat(0x17171a,.42,.44),low=510,high=745,start=scene.children.length
  const onFork=(o,t,d)=>{o.rotation.z=31.25*pi/180;o.position.set(...at35(t,d,0));return o}
  for(const s of S){
   const z=133*s,leg=(a,b,r,m,e=r,n=40)=>rod(at35(a,0,z),at35(b,0,z),r,m,e,n)
@@ -1455,16 +1502,17 @@ if(real){
  for(const s of S){
   const w=56*s
   rod(at35(high+12,-34,w),at35(high+22,-34,w),21,black)
-  tube([at35(high+14,-34,w),at35(high+50,-34,w),[420,996,w],[354,1021,w],[284,1040,w],[219,1060,w]],14,paint,64)
+  tube([at35(high+14,-34,w),at35(high+50,-34,w),[430,1004,w],[372,1034,w],[312,1058,w],[252,1080,w]],14,paint,64)
  }
 }
 // Grupare după material
 scene.updateMatrixWorld()
 batch27(undefined);batch27(undefined,true);batch27(0)
-function batch27(wheel,fork=false){
+if(real)for(const k of [0,1])batch27(undefined,false,k)
+function batch27(wheel,fork=false,tank){
  const letters=new Set(glyphs.values())
- for(let m of new Set(scene.children.filter(o=>o.isMesh&&!!o.userData.fork===fork&&o.userData.wheel===wheel&&(!o.material.transparent||letters.has(o.material))).map(o=>o.material))){
- let arr=scene.children.filter(o=>!o.userData.livery&&!!o.userData.fork===fork&&o.userData.wheel===wheel&&o.material===m&&!backParts.includes(o)&&!shields.includes(o)&&!lit.includes(o)&&!unlit.includes(o)&&(!m.map||letters.has(m)))
+ for(let m of new Set(scene.children.filter(o=>o.isMesh&&!!o.userData.fork===fork&&o.userData.wheel===wheel&&o.userData.tank===tank&&(!o.material.transparent||letters.has(o.material))).map(o=>o.material))){
+ let arr=scene.children.filter(o=>!o.userData.livery&&!!o.userData.fork===fork&&o.userData.wheel===wheel&&o.userData.tank===tank&&o.material===m&&!backParts.includes(o)&&!shields.includes(o)&&!lit.includes(o)&&!unlit.includes(o)&&(!m.map||letters.has(m)))
  if(arr.length<2)continue
  let nv=0,ni=0
  for(let o of arr){let g=o.geometry;nv+=g.attributes.position.count;ni+=g.index?g.index.count:g.attributes.position.count}
@@ -1472,13 +1520,14 @@ function batch27(wheel,fork=false){
  for(let o of arr){let g=o.geometry;g.applyMatrix4(o.matrixWorld);pos.set(g.attributes.position.array,i*3);norm.set(g.attributes.normal.array,i*3);if(uv)uv.set(g.attributes.uv.array,i*2)
  for(let k=0;k<(g.index?g.index.count:g.attributes.position.count);k++)idx[j++]=i+(g.index?g.index.array[k]:k)
  i+=g.attributes.position.count;scene.remove(o);g.dispose()}
- let g=new T.BufferGeometry;g.setAttribute('position',new T.BufferAttribute(pos,3));g.setAttribute('normal',new T.BufferAttribute(norm,3));g.setIndex(new T.BufferAttribute(idx,1));if(uv)g.setAttribute("uv",new T.BufferAttribute(uv,2));Object.assign(mesh(g,m).userData,{wheel,fork})
+ let g=new T.BufferGeometry;g.setAttribute('position',new T.BufferAttribute(pos,3));g.setAttribute('normal',new T.BufferAttribute(norm,3));g.setIndex(new T.BufferAttribute(idx,1));if(uv)g.setAttribute("uv",new T.BufferAttribute(uv,2));Object.assign(mesh(g,m).userData,{wheel,fork,tank})
  }
 }
 for(let o of scene.children)if(o.isMesh&&!o.material.transparent){o.castShadow=true;o.receiveShadow=true}
 
-covers.length=0;for(let o of shields)o.visible=true
+covers.length=0
 return {real,buildWheel27,buildFender27,batch27,backParts,shields,lit,unlit,screens:[shortScreen,tallScreen,lowScreen],made:new Set([0]),
+ tanks:real?[0,1].map(k=>scene.children.slice(first35).filter(o=>o.userData.tank===k)):[],
  poses:scene.children.slice(first35).map(o=>[o,o.position.clone(),o.quaternion.clone()]),
  axle:V(ax,ay,0),pivot:real?V(...at35(716,0,0)):V(546,926,0),rear:V(-840,333,0),rearRadius:rearR}
 }
@@ -1487,16 +1536,32 @@ let bike35=bikes35[0]=build35(true)
 let shadow=texture(256,256,c=>{let g=c.createRadialGradient(128,128,0,128,128,128);g.addColorStop(0,'black');g.addColorStop(.55,'rgba(0,0,0,.4)');g.addColorStop(1,'transparent');c.fillStyle=g;c.fillRect(0,0,256,256)})
 for(let [x,w,h,o] of [[-282,3870,1430,.32],[-680,2620,950,.31],[0,1940,650,.38],[-840,728,436,.85],[840,613,261,.87]])mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({map:shadow,opacity:o,transparent:true,depthWrite:false}),[x,0,0]).rotation.x=-pi/2
 const $=s=>document.getElementById(s),buttons=[...document.querySelectorAll('[data-pose]')].sort((a,b)=>a.dataset.pose-b.dataset.pose)
-const worn35={pad:true,guard:true}
-for(let id of ['pad','guard','lamp']){
-let active=true
-$(id).onclick=()=>{active=!active;$(id).setAttribute('aria-pressed',String(active));if(id in worn35){worn35[id]=active;for(let o of id==='pad'?bike35.backParts:bike35.shields)o.visible=active}
-if(id==='lamp'){led.color.set(active?0xf0faff:0x55575a);strip.color.set(active?0xff2610:0x4d1014);edgeRed.color.set(active?0xff9473:0x78101a)}
+// Ce este montat pe motocicleta din scenă. Pe cea reală deflectoarele stau scoase, ca în filmări, iar proiectul le are montate.
+const worn35={pad:true,guard:[false,true],tank:0}
+let ignition=true
+function wear36(){
+ const {real,backParts,shields,lit,unlit,tanks}=bike35,guard=worn35.guard[Number(!real)]
+ for(const o of tanks.flat())o.visible=o.userData.tank===worn35.tank
+ for(const o of backParts)o.visible=worn35.pad
+ for(const o of shields)o.visible=guard
+ for(const [list,on] of [[lit,ignition],[unlit,!ignition]])for(const o of list)o.visible=on&&(o.userData.tank??worn35.tank)===worn35.tank
+ for(const [id,on] of [['pad',worn35.pad],['guard',guard],['dash',ignition]])$(id).setAttribute('aria-pressed',String(on))
+ // Ieșirea evacuării motocicletei reale nu se vede în filmări, deci nu are buton
+ $('tankset36').hidden=!real;document.querySelector('[data-detail="16"]').hidden=real
+ picks36.forEach((el,i)=>el.setAttribute('aria-pressed',String(i===worn35.tank)))
+ shadowMap21=null;key.shadow.needsUpdate=true;dirty=true
+}
+const picks36=[...$('tanks36').children]
+picks36.forEach((el,i)=>el.onclick=()=>{worn35.tank=i;wear36()})
+$('pad').onclick=()=>{worn35.pad=!worn35.pad;wear36()}
+$('guard').onclick=()=>{const own=Number(!bike35.real);worn35.guard[own]=!worn35.guard[own];wear36()}
+$('dash').onclick=()=>{ignition=!ignition;wear36()}
+{let active=true
+$('lamp').onclick=()=>{active=!active;$('lamp').setAttribute('aria-pressed',String(active))
+led.color.set(active?0xf0faff:0x55575a);strip.color.set(active?0xff2610:0x4d1014);edgeRed.color.set(active?0xff9473:0x78101a)
 shadowMap21=null;key.shadow.needsUpdate=true;dirty=true}}
 let wi=0
 const winds20=[...$('winds').children];function setWind(i){wi=i;bike35.screens.forEach((group,j)=>group.forEach(o=>o.visible=j===wi));winds20.forEach(el=>el.setAttribute('aria-pressed',String(+el.dataset.w===wi)));shadowMap21=null;key.shadow.needsUpdate=true;dirty=true}
-let ignition=true
-$('dash').onclick=()=>{ignition=!ignition;$('dash').setAttribute('aria-pressed',String(ignition));for(let o of bike35.lit)o.visible=ignition;for(let o of bike35.unlit)o.visible=!ignition;dirty=true}
 $('bat').onclick=()=>{go(.86,.119,5);stop();goal.set(498,1040,0);Z=innerWidth<980?1.12:1.04}
 let details7=[[-1.57,.14,220,1170,0,2,.81],[-1.97,.31,82,1081,-114,4,2.45],[.76,.17,415,337,0,3,1.08],[.12,.12,819,374,0,3,.85],[-2.15,.22,-675,905,0,4,1.21],
 
@@ -1509,8 +1574,10 @@ let details7=[[-1.57,.14,220,1170,0,2,.81],[-1.97,.31,82,1081,-114,4,2.45],[.76,
 [2.71,.19,80,532,-196,4,1.01],
 [3.29,.135,17,142,-325,4,.93],
 [-1.57,.72,-1650,366,0,4,1.48],[-.24,-.536,-875,233,268,5,.75],[-.48,-.29,-1650,193,172,5,.8],[-.17,1.05,208,284,337,5,.71],[3.32,1.05,208,284,-337,5,.71]]
+// Piesele care stau în alt loc pe motocicleta reală
+const details36={1:[-1.97,.31,114,1145,-116,4,2.45],9:[-1.71,.16,255,1150,-300,4,1.04],10:[-1.39,.12,114,1302,281,4,2.1],12:[2.71,.19,125,545,-205,4,1.01],15:[-.36,.06,-560,345,285,4,.86],17:[-.17,1.05,147,355,337,5,.71],18:[3.32,1.05,147,355,-337,5,.71]}
 function detail20(i){
-let [aa,bb,x,y,w,f,k]=details7[i];go(aa,bb);goal.set(x,y,w);Z=k;F=f;}
+let [aa,bb,x,y,w,f,k]=bike35.real&&details36[i]||details7[i];go(aa,bb);goal.set(x,y,w);Z=k;F=f;}
 let sunny=true,place19=0
 let center=V(-333,730,0),goal=center.clone(),focus=0,F=0
 let a=.72,b=.125,z=1,A=a,B=b,Z=z,auto=true,points=new Map,pan=0,px=0,dirty=true,last=0
@@ -2022,11 +2089,7 @@ async function ride35(i){
  if(bikes35[i]){bike35=bikes35[i];scene.add(...bike35.poses.map(([o])=>o))}
  else{bike35=bikes35[i]=build35(!i);choose10(index10);fit35()}
  // Echiparea aleasă trece pe noua motocicletă
- setWind(wi);choose10(index10)
- for(const o of bike35.backParts)o.visible=worn35.pad
- for(const o of bike35.shields)o.visible=worn35.guard
- for(const o of bike35.lit)o.visible=ignition
- for(const o of bike35.unlit)o.visible=!ignition
+ setWind(wi);choose10(index10);wear36()
  apply19(place19)
 }
 picks35.forEach((el,i)=>el.onclick=()=>ride35(i))
@@ -2054,7 +2117,7 @@ $('help').setAttribute('aria-controls','guide')
 $('close').onclick=()=>setPanel(null,true)
 $('decor').onclick=()=>{let open=$('location').hidden;if(open)setPanel(null);decor20(open)}
 locations19.forEach((v,i)=>v.onclick=()=>{open27(i);decor20(false);$('decor').focus()})
-winds20.forEach(el=>el.onclick=()=>setWind(+el.dataset.w));setWind(0)
+winds20.forEach(el=>el.onclick=()=>setWind(+el.dataset.w));setWind(0);wear36()
 function syncPlay(){
  let el=$('play')
  el.setAttribute('aria-pressed',String(auto));el.querySelector('span').textContent=tr24(auto?'Pauză':'Rotire 360°')
@@ -2132,7 +2195,7 @@ async function sceneAssets27(i){
     buf[j]=lut[p[j]];buf[j+1]=lut[p[j+1]];buf[j+2]=lut[p[j+2]];buf[j+3]=15360
    }
    const map=new T.DataTexture(buf,w,h,T.RGBAFormat,T.HalfFloatType)
-   map.mapping=T.EquirectangularReflectionMapping;map.needsUpdate=true
+   map.mapping=T.EquirectangularReflectionMapping;map.magFilter=map.minFilter=T.LinearFilter;map.needsUpdate=true
    maps19[i]=map
   }else Object.assign(places21[i],{w,h,p})
   c.width=c.height=1
