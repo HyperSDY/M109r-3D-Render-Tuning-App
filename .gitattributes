@@ -1,0 +1,5 @@
+dist/** -text
+history/site.bundle.* binary
+*.md text eol=lf
+*.py text eol=lf
+*.cjs text eol=lf

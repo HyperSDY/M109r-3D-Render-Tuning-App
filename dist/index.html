@@ -1,0 +1,166 @@
+<!doctype html><html lang="en"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>Suzuki Intruder M1800R • Bagger</title><link rel="preload" as="image" media="(max-width: 950px), (pointer:coarse)" href="wallA-m.webp"><link rel="preload" as="image" media="(max-width: 950px), (pointer:coarse)" href="wallB-m.webp"><link rel="preload" as="image" media="(max-width: 950px), (pointer:coarse)" href="wallC-m.webp"><link rel="preload" as="image" media="(max-width: 950px), (pointer:coarse)" href="wallD-m.webp"><link rel="preload" as="image" media="(max-width: 950px), (pointer:coarse)" href="concrete-m.webp"><link rel="preload" href="three-r.js" as="script"><link rel="preload" href="viewer34.js" as="script"><meta property="og:type" content="website"><meta property="og:url" content="https://intruder-bagger-360-a82b26.courageouspivot32.chatgpt.site/"><meta property="og:title" content="Suzuki Intruder M1800R • Bagger SE 360°"><meta property="og:description" content="Explore the custom Bagger SE in interactive 3D. Take a 360° tour and customize the bike."><meta property="og:image" content="https://intruder-bagger-360-a82b26.courageouspivot32.chatgpt.site/intruder-360.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Black Suzuki Intruder M1800R Bagger SE in a custom motorcycle garage"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Suzuki Intruder M1800R • Bagger SE 360°"><meta name="twitter:description" content="Explore the custom Bagger SE in interactive 3D. Take a 360° tour and customize the bike."><meta name="twitter:image" content="https://intruder-bagger-360-a82b26.courageouspivot32.chatgpt.site/intruder-360.jpg"><meta name="twitter:image:alt" content="Black Suzuki Intruder M1800R Bagger SE in a custom motorcycle garage">
+<script>try{if(localStorage.getItem('intruder.ui.lang')==='ro')document.documentElement.lang='ro'}catch{}</script><style>*{box-sizing:border-box} [hidden]{display:none!important}
+:root{--ink:#191c20;--red:#c03724;--gap:clamp(14px,3vw,48px);--bottom:max(env(safe-area-inset-bottom),clamp(14px,3vh,36px));--paper:#fffffff5;--shade:0 6px 26px #14161916,0 1px 3px #0001}
+body{margin:0;color:var(--ink);background:radial-gradient(ellipse at 50% 42%,#faf9f7,#dadbdc 76%,#c5c7c9);font:14px Arial,sans-serif;overflow:hidden;user-select:none}
+#backdrop,#stage,canvas{position:absolute;inset:0}#backdrop{background-size:cover;background-position:93% center;transform-origin:50% 100%}
+#stage{inset:0;overflow:hidden}canvas{touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+header,.right,nav,.title,#decor,.toggle{display:flex;align-items:center}
+header{position:absolute;top:var(--gap);left:var(--gap);right:var(--gap);justify-content:space-between;pointer-events:none}
+.right{gap:10px;pointer-events:auto}
+small,h3,#decor b{font-size:11px;letter-spacing:1.55px;font-weight:700}
+small:before{content:'';display:inline-block;width:21px;height:8px;transform:skewX(-28deg);margin-right:9px;background:#d73a24}
+h1{font-size:clamp(24px,3vw,42px);letter-spacing:-.055em;margin:4px 0 0}
+body:not([data-place="0"]) .brand{color:white;text-shadow:0 1px 6px #0009}
+body:not([data-place="0"]) #backdrop:after{content:'';position:absolute;inset:0;background:linear-gradient(145deg,#000a,transparent 36%)}
+button{color:inherit;font:600 14px Arial,sans-serif;background:none;border:0;border-radius:12px;cursor:pointer;min-height:44px;touch-action:manipulation}
+button:hover{background:#e8ebee}button:focus-visible,canvas:focus-visible{outline:3px solid #3475de;outline-offset:-3px}
+svg{width:21px;height:21px;display:block;margin:auto;flex:none}
+nav,#decor,#help,aside{background:var(--paper);box-shadow:var(--shade);border-radius:18px}
+#help{width:46px;border-radius:50%;height:46px}
+#decor{gap:10px;padding:8px 15px;text-align:left;border-radius:16px}
+#decor span{min-width:72px}#decor strong{font-size:14px}#decor b{display:block;color:#686b70;font-size:10px;text-transform:uppercase;margin-bottom:3px}
+#decor svg:last-child{width:16px}
+#location{position:absolute;right:calc(var(--gap) + 56px);top:calc(var(--gap) + 65px);width:184px;z-index:6;display:grid;padding:6px}
+#location button{text-align:left;padding:0 14px}#location button[aria-pressed=true]:after{content:'✓';float:right}
+#tools{position:absolute;right:var(--gap);top:50%;transform:translateY(-50%);flex-direction:column;padding:4px}
+#tools button,#close{width:44px}#reset{border-top:1px solid #ddd}
+#dock{position:absolute;bottom:var(--bottom);left:50%;transform:translateX(-50%);padding:6px;gap:4px;border-radius:23px}
+#dock button{width:102px;height:62px;font-size:13px;border-radius:17px}
+#dock svg{margin:0 auto 6px}
+button[aria-expanded=true],button[aria-pressed=true]:not(.toggle),button.current,#decor[aria-expanded=true]{background:var(--ink);color:white}
+#decor[aria-expanded=true] b{color:white}
+#play{background:var(--red);color:#fff}#play:hover{background:#992e20}#play svg{fill:currentColor}
+#hint{position:absolute;bottom:calc(var(--bottom) + 86px);left:50%;transform:translateX(-50%);text-align:center;pointer-events:none}
+#hint span{display:inline-block;background:#ffffffdf;color:#34383a;font-size:12px;line-height:1.4;padding:6px 12px;border-radius:16px;white-space:nowrap}
+#panel{position:absolute;left:var(--gap);top:50%;transform:translateY(-50%);width:340px;max-height:calc(100dvh - 252px);overflow:hidden;display:flex;flex-direction:column;border-radius:22px;z-index:3}
+.title{padding:10px 12px 6px 20px;justify-content:space-between}
+h2{font-size:20px;letter-spacing:-.6px;margin:0}h3{margin:16px 0 6px;letter-spacing:1px;text-transform:uppercase;color:#686b70;grid-column:1/-1}
+h3:first-child{margin-top:0}
+#list{overflow:auto;overscroll-behavior:contain;padding:4px 16px 16px;scrollbar-width:thin}
+#views,#parts,#wheels,#winds{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
+#list button:not(.toggle):not(.current):not([aria-pressed=true]){background:#eef0f2}
+#list button:hover{box-shadow:inset 0 0 0 2px #999}
+#wheels,#winds{grid-template-columns:1.3fr 1.15fr .65fr;margin-bottom:8px}
+#winds{grid-template-columns:repeat(3,1fr)}#wheels button{font-size:12px;padding:0 3px}
+#spec10{font:12px Arial;color:#474b51;display:block;text-align:center;white-space:pre}
+.toggle{width:100%;justify-content:space-between;padding:0 6px;min-height:49px}
+.toggle i{display:block;background:#787c80;width:40px;height:24px;padding:3px;border-radius:16px}
+.toggle i:before{content:'';display:block;background:white;width:18px;height:18px;border-radius:50%}
+.toggle[aria-pressed=true] i{background:var(--red)}.toggle[aria-pressed=true] i:before{transform:translateX(16px)}
+#guide{line-height:1.5;padding:0 5px}
+body.open #hint{display:none}
+@media(max-width:850px) and (orientation:portrait){
+ :root{--gap:14px;--bottom:max(env(safe-area-inset-bottom),10px)}
+ #dock{width:calc(100% - 18px);max-width:505px;gap:1px;padding:4px}
+ #dock button{font-size:clamp(10px,2.85vw,13px);width:20%;height:59px;padding:0 1px}
+ #hint{bottom:calc(var(--bottom) + 78px)}
+ #panel{left:9px;right:9px;top:auto;bottom:calc(var(--bottom) + 76px);width:auto;max-height:42dvh;transform:none}
+ 
+ 
+ #tools{right:14px;top:77px;transform:none;flex-direction:row;padding:1px}
+ #reset{border-top:0;border-left:1px solid #ddd}
+ #location{top:72px;right:14px}
+ #decor{padding:7px 10px;gap:4px}#decor svg:first-child{display:none}#decor span{min-width:60px}#decor strong{font-size:12px}
+ small{font-size:9px;letter-spacing:1px}h1{font-size:clamp(17px,5.5vw,25px)}
+ .right{gap:4px}#help{width:40px;height:42px}
+ #list button{font-size:13px}
+ body[data-place="1"] #backdrop{top:125px;background-position:92% center}
+ body[data-place="1"]{background:#283c50}
+ body[data-place="1"] #backdrop:after{background:linear-gradient(#283c50,transparent 5%)}
+}
+@media(orientation:landscape) and (max-height:660px){
+ :root{--gap:10px;--bottom:6px}
+ #panel{width:min(310px,44vw);top:7px;transform:none;max-height:calc(100dvh - 73px)}
+ 
+ body.open .brand,#hint{visibility:hidden}
+ #dock button{height:47px;font-size:11px;width:clamp(58px,15vw,90px)}
+ #dock svg{height:17px;margin-bottom:3px}
+ #dock{padding:3px}#tools{right:8px;padding:1px}
+ #tools button{width:38px;min-height:38px}
+ h1{font-size:20px}#decor{padding:5px 10px}#location{top:60px}
+ #list{padding:4px 9px 10px}#list button{font-size:12px}
+}
+#find20,#none20{grid-column:1/-1;width:100%;padding:11px 12px;font:16px Arial;color:#292e34}
+#find20{background:#fff;border:1px solid #bec3ca;border-radius:12px}
+#find20:not(:placeholder-shown){position:sticky;top:0}
+#list #parts button{padding:6px;line-height:1.2}
+@media(max-width:365px){#dock button{letter-spacing:-.3px}.brand small{letter-spacing:.2px}.brand small:before{display:none}#decor{padding:5px}}
+@media(max-height:500px) and (orientation:portrait){#panel{max-height:38dvh}.title{padding:0 10px}}
+
+#world21{width:100%;height:100%;pointer-events:none}#stage{isolation:isolate}#backdrop{display:none}body[data-place="2"]{background:#332821}body[data-place="1"]{background:#ac9477}body:not([data-place="0"]) .brand{text-shadow:0 2px 6px #000,0 1px 18px #0009}#stage{background:transparent}body.loading22:after{content:"Se pregătește garajul…";position:fixed;inset:0;display:grid;place-items:center;background:#1a1b1d;color:#f5eee4;z-index:10;font:600 16px Arial;letter-spacing:.02em}body:not([data-place="0"]) #stage:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 48%,transparent 53%,#090a0d26 100%)}body:not([data-place="0"]) header{z-index:1}body:not([data-place="0"]) .brand{text-shadow:0 2px 6px #000b}body:not([data-place="0"]):before{content:"";position:fixed;pointer-events:none;inset:0 35% 77% 0;background:linear-gradient(155deg,#0009,transparent 58%);z-index:1}
+#panel{position:fixed;left:clamp(12px,1.65vw,26px);width:clamp(300px,24vw,334px);background:rgba(253,253,254,.955);border:1px solid #ffffffbd;box-shadow:0 12px 48px #0e101c26,0 2px 6px #0001;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+#panel .title{flex-shrink:0;padding:9px 10px 8px 18px;border-bottom:1px solid #14203312;margin-bottom:10px}
+#close{background:#16191d0a;border-radius:50%}#close:hover{background:#16191d1a}
+#list{min-height:0}#list button{overflow-wrap:anywhere}
+#panel #wheels button{font-size:12px}
+#panel #spec10{white-space:normal;line-height:1.55}
+@keyframes enter23{from{opacity:0;translate:-17px 0}to{opacity:1;translate:0 0}}
+@keyframes tab23{from{opacity:.5;translate:-5px 0}to{opacity:1;translate:0 0}}
+@media(prefers-reduced-motion:no-preference){
+ #panel:not([hidden]){animation:enter23 210ms cubic-bezier(.2,.7,.25,1)}
+ #list section:not([hidden]){animation:tab23 160ms ease-out}
+}
+@media(max-width:850px) and (orientation:portrait){
+ #panel{left:10px;right:auto;width:min(320px,calc(100vw - 20px));max-height:min(46dvh,calc(100dvh - 211px));bottom:calc(var(--bottom) + 77px)}
+ #panel .title{padding:5px 8px 5px 15px;margin-bottom:6px}
+}
+@media(orientation:landscape) and (max-height:660px){
+ #panel{left:9px;width:min(302px,46vw);max-height:calc(100dvh - 76px)}
+ #panel .title{padding:3px 6px 3px 13px;margin-bottom:5px}
+ #panel #wheels button{font-size:11px}
+}
+html[lang=en] body.loading22:after{content:"Preparing the garage…"}
+#lang24{display:flex;align-items:center;background:var(--paper);border-radius:16px;box-shadow:var(--shade);padding:4px;gap:2px}
+#lang24 button{font-size:12px;min-height:39px;width:42px;padding:0;letter-spacing:.4px}
+#decor span{min-width:103px}
+@media(max-width:680px){
+ #lang24{padding:3px;gap:0;border-radius:14px}#lang24 button{width:34px;min-height:38px;font-size:11px}
+ #decor span{min-width:84px}#decor strong{font-size:12px}#decor svg:first-child{display:none}
+ .right{gap:5px}#decor{gap:3px;padding:6px 8px}#help{width:39px}
+}
+@media(max-width:455px){
+ header{left:9px;right:9px}.brand small{display:none}.brand h1{max-width:85px;font-size:17px;line-height:1.04;margin:0}
+ #decor span{min-width:81px}#decor strong{font-size:11px}
+}
+@media(max-width:350px){
+ #decor svg:last-child{display:none}.right{gap:3px}#decor{padding:5px}#lang24 button{width:31px}.brand h1{font-size:15px;max-width:69px}
+}
+#decor[aria-busy=true]{animation:wait27 1s ease-in-out infinite alternate}@keyframes wait27{to{opacity:.55}}
+#panel #wheels{grid-template-columns:repeat(2,minmax(0,1fr))}
+#panel #wheels button{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;min-height:50px;height:auto;padding:6px 2px;line-height:1.2}
+#wheels small{font-size:11px;opacity:.85;font-weight:500;letter-spacing:0}
+#compare28{text-align:center;color:#51575e;font-size:12px;line-height:1.6;font-variant-numeric:tabular-nums}
+#avon29{text-align:center;font-size:13px;font-weight:700;margin-bottom:4px}
+#panel #wheels button:nth-child(2) small{font-size:10px}
+#paint30{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+#panel #paint30 button{display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;font-size:12px;padding:4px}
+#paint30 i{display:block;width:26px;height:26px;flex-shrink:0;border-radius:50%;box-shadow:0 0 0 1px #9998;background:linear-gradient(140deg,#060609 18%,#505157 36%,#050609 52%)}
+#paint30 #irezumi30 i{background:linear-gradient(135deg,#171417 25%,#ffdb92 26% 32%,#a30e19 33% 60%,#f2c675 61% 66%,#101927 67%)}
+#status30:not(:empty){font-size:12px;margin:6px auto;text-align:center}
+#paint30{grid-template-columns:repeat(3,minmax(0,1fr))}
+#panel #paint30 button{flex-direction:column;gap:5px;padding:8px 1px;font-size:11px}
+#paint30 #candy31 i{background:linear-gradient(140deg,#310546 9%,#f1e7ff 21%,#dc051d 37%,#840018 56%,#ffdb7d 59% 65%,#291651 68%,#180628)}
+#paint30{grid-template-columns:repeat(2,minmax(0,1fr))}
+#panel #paint30 button{flex-direction:row;gap:6px;padding:6px 2px;font-size:12px}
+#paint30 #jade32 i{background:linear-gradient(135deg,#050808 24%,#edbb62 26%,#08674c 30%,#013728 54%,#edbb62 56%,#fff5df 61%,#eacda9 91%)}
+#paint30 #boss33{grid-column:1/-1}
+#paint30 #boss33 i{background:linear-gradient(150deg,#550216 12%,#b9102a 30%,#83041e 40%,#fafbff 41%,#adb8c2 47%,#171419 48% 51%,#ffda83 52%,#c68829 62%,#34343d 63%,#090a0d 96%)}
+</style><body class="loading22" data-place="2">
+<div id="backdrop"></div><main id="stage"><canvas id="view" aria-label="Motocicletă 3D" tabindex="0"></canvas><canvas id="world21" aria-hidden="true" style="z-index:-1" hidden></canvas></main>
+<header><div class="brand"><small>SUZUKI &nbsp; / &nbsp; BAGGER SE</small><h1>Intruder M1800R</h1></div>
+<div class="right"><div id="lang24" role="group" aria-label="Limbă"><button lang="ro" aria-label="Română" title="Română" aria-pressed="true">RO</button><button lang="en" aria-label="English" title="English" aria-pressed="false">EN</button></div><button id="decor" aria-expanded="false" aria-controls="location"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v16H3z M3 17l6-6 4 4 3-3 5 5 M17 8a1 1 0 1 1-2 0 1 1 0 1 1 2 0"/></svg><span><b>Decor</b><strong>Garaj seara</strong></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button><button id="help" title="Cum folosesc modelul?" aria-label="Cum folosesc modelul?"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 12a9.5 9.5 0 1 1-19 0 9.5 9.5 0 1 1 19 0 M9 9a3 3 0 1 1 4.6 2.5c-1.6 1-1.6 1.5-1.6 2.5 M12 17h.01"/></svg></button></div></header>
+<nav id="location" aria-label="Decor" hidden><button>Studio alb</button><button>Route 66</button><button>Garaj seara</button></nav>
+<nav id="tools" aria-label="Control cameră"><button id="plus" title="Mărește" aria-label="Mărește"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14 M12 5v14"/></svg></button><button id="minus" title="Micșorează" aria-label="Micșorează"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg></button><button id="reset" title="Revino la vederea inițială" aria-label="Revino la vederea inițială"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10a9 9 0 1 1 2 8 M3 4v6h6"/></svg></button></nav>
+<div id="hint" role="status"><span>Trage pentru rotire · Folosește rotița pentru zoom</span></div>
+<nav id="dock" aria-label="Comenzi principale"><button id="tab-views" aria-controls="views" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h3l2-3h8l2 3h3v13H3z M16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg><span>Vederi</span></button><button id="tab-parts" aria-controls="parts" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0 M15 15l6 6 M10 7v6 M7 10h6"/></svg><span>Detalii</span></button><button id="play" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg><span>Rotire 360°</span></button><button id="tab-config" aria-controls="config" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h6m4 0h8M3 12h11m4 0h3M3 18h3m4 0h11 M13 6a2 2 0 1 1-4 0 2 2 0 1 1 4 0 M18 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0 M10 18a2 2 0 1 1-4 0 2 2 0 1 1 4 0"/></svg><span>Echipare</span></button><button id="tab-lighting" aria-controls="lighting" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0 M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg><span>Lumini</span></button></nav><aside id="panel" hidden aria-labelledby="heading"><div class="title"><h2 id="heading"></h2><button id="close" title="Închide" aria-label="Închide"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M6 18L18 6"/></svg></button></div><div id="list"><section id="views" hidden><button data-pose="0">Față</button><button data-pose="2">Spate</button><button data-pose="3">Stânga</button><button data-pose="1">Dreapta</button><button data-pose="4">De sus</button><button data-pose="5">De la ghidon</button></section><section id="parts" hidden><input id="find20" type="search" placeholder="Caută o piesă…" aria-label="Caută o piesă"><span id="none20" hidden>Nicio piesă găsită</span><h3>Ghidon și bord</h3><button data-detail="0">Interior batwing</button><button data-pose="7">Instrumente</button><button data-detail="1">Quad Lock</button><button data-detail="10">Ursuleț</button><button data-detail="9">Boxă față</button><h3>Partea din față</h3><button id="bat">Batwing</button><button data-pose="8">Far</button><button data-pose="9">Roată față</button><button data-detail="3">Aripă față</button><button data-detail="2">Radiator și chin scoop</button><h3>Motor și comenzi</h3><button data-pose="10">Motor stânga</button><button data-pose="6">Motor dreapta</button><button data-detail="12">Filtru stânga</button><button data-detail="11">Filtru dreapta</button><button data-detail="18">Platformă și schimbător</button><button data-detail="17">Platformă și frână</button><button data-detail="13">Cric</button><h3>Rezervor și șa</h3><button data-detail="5">Rezervor</button><button data-detail="6">Profil rezervor</button><button data-detail="7">Șa</button><button data-detail="4">Spătar</button><h3>Spate și evacuare</h3><button data-detail="8">Coburi</button><button data-detail="14">Plăcuță</button><button data-pose="11">Evacuare</button><button data-detail="15">Tobă sub cob</button><button data-detail="16">Ieșire evacuare</button></section><section id="config" hidden><h3>Finisaj</h3><div id="paint30"><button id="black30" aria-pressed="true"><i></i><span>Negru lucios</span></button><button id="irezumi30" aria-pressed="false"><i></i><span>Irezumi</span></button><button id="candy31" aria-pressed="false"><i></i><span>Candy Ryū</span></button><button id="jade32" aria-pressed="false"><i></i><span>Imperial Jade</span></button><button id="boss33" aria-pressed="false"><i></i><span>B.O.S.S. Candy</span></button></div><div id="status30" role="status"></div><h3>Roată față</h3><div id="wheels">
+<button>18″ Standard 130<small>130/70 R18</small></button>
+<button>18″ Standard 150<small>150/70 R18 · WW</small></button>
+<button>18″ Standard 160<small>160/60 R18</small></button>
+<button>18″ Fat Tire<small>180/55 R18</small></button>
+<button>21″ Standard<small>130/60 R21</small></button>
+<button>21″ Fat<small>180/50 R21 · +3°</small></button>
+</div><div id="avon29" hidden>Avon Cobra Chrome WhiteWall</div><output id="spec10" aria-live="polite"></output><div id="compare28"></div><h3>Parbriz</h3><div id="winds"><button data-w="2">Scurt</button><button data-w="0">Mediu</button><button data-w="1">Înalt</button></div><button id="pad" class="toggle" aria-pressed="true">Spătar<i></i></button><button id="guard" class="toggle" aria-pressed="true">Deflectoare<i></i></button></section><section id="lighting" hidden><button id="sun" class="toggle" aria-pressed="true">Lumină de zi<i></i></button><button id="lamp" class="toggle" aria-pressed="true">Lumini LED<i></i></button><button id="dash" class="toggle" aria-pressed="true">Bord aprins<i></i></button></section><section id="guide" hidden>
+<h3>Rotire</h3>Trage cu degetul sau cu mouse-ul. Folosește săgețile de pe tastatură pentru reglaje fine.
+<h3>Zoom și deplasare</h3>Apropie sau depărtează două degete ori folosește rotița. Mută imaginea cu două degete sau trage cu Shift apăsat.
+<h3>Revenire</h3>Apasă de două ori pe motocicletă sau folosește săgeata circulară. Echiparea rămâne neschimbată.
+<h3>Comenzi rapide</h3>Folosește + și − pentru zoom, 0 pentru revenire și Esc pentru a închide panoul.</section></div></aside><script defer src="three-r.js"></script><script defer src="viewer34.js"></script></html>
